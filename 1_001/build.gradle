@@ -1,0 +1,14 @@
+plugins {
+    id 'application'
+}
+
+application {
+    mainClass = 'App'
+}
+
+tasks.named('jar') {
+    archiveBaseName = 'sandbox-app'
+    manifest {
+        attributes 'Main-Class': application.mainClass.get()
+    }
+}
