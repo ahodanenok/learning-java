@@ -5,3 +5,4 @@ gradle/
 *.jar
 bin/
 *.class
+.vscode/
